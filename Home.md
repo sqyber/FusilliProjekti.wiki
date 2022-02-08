@@ -5,3 +5,5 @@ Fusilliprojekti wikisivu
 [Työajanseuranta](https://tuni-my.sharepoint.com/:x:/g/personal/samu_pulli_tuni_fi/EVtmk3Vro9BHrOU535G6_hIB88Ylw0x94kwlqhRURqCrcw?e=ekY2Rz)
 
 [Projektisuunnitelma](https://tuni-my.sharepoint.com/:w:/g/personal/samu_pulli_tuni_fi/ETA3dXR08aNBhuHVDopVq3EB5Q5shqj86m4jKQPZNryFgQ?e=lNOfOX)
+
+[Projektisuunnitelma](https://tuni-my.sharepoint.com/:w:/g/personal/samu_pulli_tuni_fi/EZbQefArahJNksLaU3jHy90BOrdOy2hRGfEyqhtPGqCalg?e=dcvGCV)

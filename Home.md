@@ -6,4 +6,4 @@ Fusilliprojekti wikisivu
 
 [Projektisuunnitelma](https://tuni-my.sharepoint.com/:w:/g/personal/samu_pulli_tuni_fi/ETA3dXR08aNBhuHVDopVq3EB5Q5shqj86m4jKQPZNryFgQ?e=lNOfOX)
 
-[Projektisuunnitelma](https://tuni-my.sharepoint.com/:w:/g/personal/samu_pulli_tuni_fi/EZbQefArahJNksLaU3jHy90BOrdOy2hRGfEyqhtPGqCalg?e=dcvGCV)
+[Pelisuunnitelma](https://tuni-my.sharepoint.com/:w:/g/personal/samu_pulli_tuni_fi/EZbQefArahJNksLaU3jHy90BOrdOy2hRGfEyqhtPGqCalg?e=dcvGCV)

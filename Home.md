@@ -8,4 +8,4 @@ Fusilliprojekti wikisivu
 
 [Pelisuunnitelma](https://tuni-my.sharepoint.com/:w:/g/personal/samu_pulli_tuni_fi/EZbQefArahJNksLaU3jHy90BOrdOy2hRGfEyqhtPGqCalg?e=dcvGCV)
 
-[Game Design doc](https://tuni-my.sharepoint.com/:x:/g/personal/samu_pulli_tuni_fi/EYeVsAi6xgFGnxCAW9c_LusBZHPXD8KcuVZaElko1XR5cQ?e=vx6wEe)
+[Design doc](https://tuni-my.sharepoint.com/:x:/g/personal/samu_pulli_tuni_fi/EYeVsAi6xgFGnxCAW9c_LusBZHPXD8KcuVZaElko1XR5cQ?e=vx6wEe)

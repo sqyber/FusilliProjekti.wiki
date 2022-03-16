@@ -9,3 +9,5 @@ Fusilliprojekti wikisivu
 [Pelisuunnitelma](https://tuni-my.sharepoint.com/:w:/g/personal/samu_pulli_tuni_fi/EZbQefArahJNksLaU3jHy90BOrdOy2hRGfEyqhtPGqCalg?e=dcvGCV)
 
 [Design doc](https://tuni-my.sharepoint.com/:x:/g/personal/samu_pulli_tuni_fi/EYeVsAi6xgFGnxCAW9c_LusBZHPXD8KcuVZaElko1XR5cQ?e=vx6wEe)
+
+[Asset spreadsheet](https://docs.google.com/spreadsheets/d/1LHqNyyF5WeA_nDVDVF4ZQ3nFvQQRDQcXbOnccLk-UbA/edit?usp=sharing)
